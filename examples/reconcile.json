@@ -1,0 +1,11 @@
+{
+  "sources": {
+    "onchain_rpc": 309.47,
+    "venue_api": 309.47,
+    "internal_counter": 250.10
+  },
+  "rules": [
+    ["onchain_rpc", "venue_api", 1.0, "chain vs venue API"],
+    ["onchain_rpc", "internal_counter", 5.0, "chain vs internal counter"]
+  ]
+}
